@@ -26,10 +26,10 @@ This command block setup for single player sleeping, clones the vanilla sleeping
 
 The following schematic is a plan view of the command blocks, with 'a' blocks feeding into 'b' blocks, etc. Configuration for each of these blocks is below
 
-cb1a cb2a cb3a
-     cb2b
-     cb2c
-     cb2d
+    cb1a cb2a cb3a
+         cb2b
+         cb2c
+         cb2d
 
 ### Commands required as a prerequisite
 /scoreboard objectives add sleep dummy
