@@ -72,10 +72,10 @@ The following schematic is a plan view of the command blocks, with 'a' blocks fe
 /scoreboard objective add deaths deathCount
 
 ### Configuration of each of the command blocks
-__cb1__  
+__cb1a__  
 /xp -9999L @a[score_deaths_min=1]  
 Repeat, Uncoditional, Always Active  
 
-__cb2__
+__cb1b__  
 /scoreboard players reset @a[score_deaths_min=1] deaths  
 Chain, Unconditional, Always Active  
