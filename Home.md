@@ -35,26 +35,26 @@ The following schematic is a plan view of the command blocks, with 'a' blocks fe
 /scoreboard objectives add sleep dummy
 
 ### Configuration of each of the command blocks
-__cb1a__
-Repeat, Unconditional, Always Active
-/scoreboard players add @a sleep 1 {Sleeping:1b}
+__cb1a__  
+Repeat, Unconditional, Always Active  
+/scoreboard players add @a sleep 1 {Sleeping:1b}  
 
-__cb2a__
-Repeat, Unconditional, Always Active
-/testfor @p[score_sleep_min=105]
+__cb2a__  
+Repeat, Unconditional, Always Active  
+/testfor @p[score_sleep_min=105]  
 
-__cb3a__
-Repeat, Unconditional, Always Active
-/scoreboard players set @a[score_sleep_min=1] sleep 0 {Sleeping:0b}
+__cb3a__  
+Repeat, Unconditional, Always Active  
+/scoreboard players set @a[score_sleep_min=1] sleep 0 {Sleeping:0b}  
 
-__cb2b__
-Chain, Conditional, Always Active
-/weather clear
+__cb2b__  
+Chain, Conditional, Always Active  
+/weather clear  
 
-__cb2c__
-Chain, Conditional, Always Active
-/time set 0
+__cb2c__  
+Chain, Conditional, Always Active  
+/time set 0  
 
-__cb2d__
-Chain, Conditional, Always Active
-/scoreboard players reset @a sleep
+__cb2d__  
+Chain, Conditional, Always Active  
+/scoreboard players reset @a sleep  
