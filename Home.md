@@ -58,3 +58,24 @@ Chain, Conditional, Always Active
 __cb2d__  
 Chain, Conditional, Always Active  
 /scoreboard players reset @a sleep  
+
+## Lose XP on death (pointless if keepInventory is false)
+
+This set of command blocks is used on servers where keepInventory is set to true, but you want players to lose all of their XP on death.
+
+The following schematic is a plan view of the command blocks, with 'a' blocks feeding into 'b' blocks, etc. Configuration for each of these blocks is below
+
+    cb1a
+    cb1b
+
+### Commands required as a prerequisite
+/scoreboard objective add deaths deathCount
+
+### Configuration of each of the command blocks
+__cb1__  
+/xp -9999L @a[score_deaths_min=1]  
+Repeat, Uncoditional, Always Active  
+
+__cb2__
+/scoreboard players reset @a[score_deaths_min=1] deaths  
+Chain, Unconditional, Always Active  
