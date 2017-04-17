@@ -14,3 +14,7 @@ I use this configuration on my dedicated server, with the following additional m
 * modGreifing = false
 * a set of command blocks to make players lose XP on death
 * a set of command blocks to enable single player sleeping
+
+The command blocks are configured as follows:
+
+#Single Player Sleeping
